@@ -10,7 +10,7 @@ Let's start off with how subsystems work. On Team 2^2 * 5^2 * 11, we reference s
 
 public static getInstance() {
 
-    if(pt == null) { //Merge conflict?
+    if(pt == null) {
 
         pt = new PhotonTorpedo();
 
